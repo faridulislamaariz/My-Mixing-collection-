@@ -30,7 +30,7 @@ http://103.16.24.4:8083/14.m3u8
 
 
 #EXTINF:-1,EurosportHD
-http://172.16.200.205:8088/134/index.m3u8
+http://172.16.200.205:8088/128/index.m3u8
 
 #EXTINF:-1,EurosportHD
 http://172.16.60.2:8088/134/index.m3u8
@@ -70,7 +70,7 @@ http://172.16.200.205:8088/121/index.m3u8
 http://cdn.moviemazic.xyz:8083/SonyTen3/index.m3u8
 
 #EXTINF:-1,SONY SPORTS 4 HD
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
+
 
 #EXTINF:-1,SonyTenSports5 Hd
 
@@ -103,6 +103,10 @@ http://cdn.moviemazic.xyz:8083/StarSports1HD/index.m3u8
 #EXTINF:-1,Star-Sports HINDI 1HD
 http://172.16.200.205:8088/110/index.m3u8
 
+#EXTINF:-1,Star-Sports-1-HD
+http://172.16.60.2:8088/110/index.m3u8
+
+
 #EXTINF:-1,Star-Sports-2-HD
 http://cdn.moviemazic.xyz:8083/StarSports2HD/index.m3u8
 
@@ -129,7 +133,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 http://cdn.moviemazic.xyz:8083/ASports/index.m3u8
 
 #EXTINF:-1,A SPORTS HD
-http://10.16.100.206:8080/hls/asports.m3u8
 
 #EXTINF:-1,A SPORTS HD
 http://172.16.200.205:8088/127/index.m3u8
@@ -192,7 +195,7 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
 #EXTINF:-1,Real Madrid 
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-en-web/master.m3u8
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
 #EXTINF:-1, SUPER sports
 http://172.16.60.2:8088/101/index.m3u8
